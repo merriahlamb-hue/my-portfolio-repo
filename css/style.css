@@ -321,6 +321,19 @@ p:last-child {
   margin-bottom: 2rem;
 }
 
+/* The pills don't fit on one line, so cap the width to break them evenly
+   (5 + 4) instead of leaving one pill alone on its own line. */
+.capabilities .pill-row {
+  max-width: 900px;
+}
+
+/* Narrower screens fit fewer per row, so break 4 + 3 + 2 instead. */
+@media (max-width: 959px) {
+  .capabilities .pill-row {
+    max-width: 700px;
+  }
+}
+
 .pill-row {
   display: flex;
   flex-wrap: wrap;
